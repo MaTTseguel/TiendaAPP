@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="5798a4bd71b749a4b67132b7740d45ca" Name="Diagram1">
+        <EntityTypeShape EntityType="GestionTiendaModel.Roles" Width="1.5" PointX="0.75" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionTiendaModel.Tienda" Width="1.5" PointX="3" PointY="5.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionTiendaModel.Usuarios" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionTiendaModel.UsuariosTienda" Width="1.5" PointX="5.25" PointY="1.375" IsExpanded="true" />
+        <AssociationConnector Association="GestionTiendaModel.FK__Usuarios__IdRol__4BAC3F29" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionTiendaModel.FK__UsuariosT__IdTie__5165187F" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionTiendaModel.FK__UsuariosT__UserI__5070F446" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

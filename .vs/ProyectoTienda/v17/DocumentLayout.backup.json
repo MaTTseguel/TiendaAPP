@@ -1,0 +1,274 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\controllers\\tiendacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\controllers\\tiendacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\models\\gestiontiendabdentity.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\models\\gestiontiendabdentity.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\views\\tienda\\listatienda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\views\\tienda\\listatienda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\views\\tienda\\borrartienda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\views\\tienda\\borrartienda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\views\\tienda\\detalletienda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\views\\tienda\\detalletienda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\views\\tienda\\editartienda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\views\\tienda\\editartienda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\views\\tienda\\creartienda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\views\\tienda\\creartienda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\controllers\\registrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\controllers\\registrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\controllers\\gestioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\controllers\\gestioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\views\\gestion\\gestionadministrador.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\views\\gestion\\gestionadministrador.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\views\\acceso\\accesousuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\views\\acceso\\accesousuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\views\\gestion\\gestionusuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\views\\gestion\\gestionusuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|c:\\users\\mathi\\source\\repos\\proyectotienda\\proyectotiendaapp\\views\\registro\\registro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8F9622A-712E-4346-A7C0-F53FA582E730}|ProyectoTiendaAPP\\ProyectoTiendaAPP.csproj|solutionrelative:proyectotiendaapp\\views\\registro\\registro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BorrarTienda.cshtml",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Tienda\\BorrarTienda.cshtml",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Views\\Tienda\\BorrarTienda.cshtml",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Tienda\\BorrarTienda.cshtml",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Views\\Tienda\\BorrarTienda.cshtml",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAADwAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-17T22:26:35.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DetalleTienda.cshtml",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Tienda\\DetalleTienda.cshtml",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Views\\Tienda\\DetalleTienda.cshtml",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Tienda\\DetalleTienda.cshtml",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Views\\Tienda\\DetalleTienda.cshtml",
+              "ViewState": "AQIAACcAAAAAAAAAAAAAADgAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-17T22:23:36.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EditarTienda.cshtml",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Tienda\\EditarTienda.cshtml",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Views\\Tienda\\EditarTienda.cshtml",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Tienda\\EditarTienda.cshtml",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Views\\Tienda\\EditarTienda.cshtml",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAAD4AAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-17T22:13:31.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CrearTienda.cshtml",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Tienda\\CrearTienda.cshtml",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Views\\Tienda\\CrearTienda.cshtml",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Tienda\\CrearTienda.cshtml",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Views\\Tienda\\CrearTienda.cshtml",
+              "ViewState": "AQIAACoAAAAAAAAAAAAAAEMAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-17T22:04:01.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ListaTienda.cshtml",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Tienda\\ListaTienda.cshtml",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Views\\Tienda\\ListaTienda.cshtml",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Tienda\\ListaTienda.cshtml",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Views\\Tienda\\ListaTienda.cshtml",
+              "ViewState": "AQIAACcAAAAAAAAAAAAAADMAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-17T21:58:38.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABYAAABVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-17T21:46:07.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GestionUsuario.cshtml",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Gestion\\GestionUsuario.cshtml",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Views\\Gestion\\GestionUsuario.cshtml",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Gestion\\GestionUsuario.cshtml",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Views\\Gestion\\GestionUsuario.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-17T21:42:21.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GestionAdministrador.cshtml",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Gestion\\GestionAdministrador.cshtml",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Views\\Gestion\\GestionAdministrador.cshtml",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Gestion\\GestionAdministrador.cshtml",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Views\\Gestion\\GestionAdministrador.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-17T21:42:07.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccesoUsuario.cshtml",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Acceso\\AccesoUsuario.cshtml",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Views\\Acceso\\AccesoUsuario.cshtml",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Acceso\\AccesoUsuario.cshtml",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Views\\Acceso\\AccesoUsuario.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-17T21:23:20.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Registro.cshtml",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Registro\\Registro.cshtml",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Views\\Registro\\Registro.cshtml",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Views\\Registro\\Registro.cshtml",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Views\\Registro\\Registro.cshtml",
+              "ViewState": "AQIAAC4AAAAAAAAAAAAqwE8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-17T21:11:50.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccesoController.cs",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Controllers\\AccesoController.cs",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Controllers\\AccesoController.cs",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Controllers\\AccesoController.cs",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Controllers\\AccesoController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAA8AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-17T21:06:58.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TiendaController.cs",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Controllers\\TiendaController.cs",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Controllers\\TiendaController.cs",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Controllers\\TiendaController.cs",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Controllers\\TiendaController.cs",
+              "ViewState": "AQIAAC4AAAAAAAAAAAArwCkAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-17T21:06:41.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GestionController.cs",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Controllers\\GestionController.cs",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Controllers\\GestionController.cs",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Controllers\\GestionController.cs",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Controllers\\GestionController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-17T21:06:27.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegistroController.cs",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Controllers\\RegistroController.cs",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Controllers\\RegistroController.cs",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Controllers\\RegistroController.cs",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Controllers\\RegistroController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-17T21:06:00.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GestionTiendaBDEntity.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Models\\GestionTiendaBDEntity.edmx",
+              "RelativeDocumentMoniker": "ProyectoTiendaAPP\\Models\\GestionTiendaBDEntity.edmx",
+              "ToolTip": "C:\\Users\\mathi\\source\\repos\\ProyectoTienda\\ProyectoTiendaAPP\\Models\\GestionTiendaBDEntity.edmx [Diagram1]",
+              "RelativeToolTip": "ProyectoTiendaAPP\\Models\\GestionTiendaBDEntity.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2024-06-17T21:03:53.249Z",
+              "EditorCaption": " [Diagram1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
